@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Evelyn 👋
 
-<!--
-**evelynkoliveira/evelynkoliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Law graduate currently transitioning into Artificial Intelligence, combining a legal background with growing technical skills.
 
-Here are some ideas to get you started:
+I have professional experience in Ireland working with GDPR and a strong interest in data protection, AI governance, and the EU AI Act.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🇧🇷 Native in Brazilian Portuguese
+- 🇬🇧 Fluent in English
+- 🇪🇸 Intermediate Spanish with professional experience
+- 🇮🇹 Strong comprehension of Italian and able to communicate
+
+## What I'm currently focused on
+- Python fundamentals
+- Logic and problem solving
+- Data analysis
+- Artificial Intelligence foundations
+- GDPR, data protection, and AI regulation
+
+## Goals
+To build a strong portfolio in technology and Artificial Intelligence, connecting legal knowledge, multilingual communication, and practical technical projects.
+
+## Featured projects
+- Python from zero
+- Future data analysis projects
+- Future AI projects
+- Future Law + AI projects
